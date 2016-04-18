@@ -2,7 +2,7 @@
 
 scraping is a technique in programming that require skills in reading through the stream of the connection between client and server.
 
-Scraping, web scraping particularly useful in data-mining, data-analysis and statistical.Scraping widely used by search engine.
+Scraping, web scraping particularly useful in data-mining, data-analysis and statistical.Scraping widely used by [search engine](https://scrapealot.com/google-dork/).
 
 
 
