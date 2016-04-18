@@ -6,4 +6,4 @@ Scraping, web scraping particularly useful in data-mining, data-analysis and sta
 
 
 
-checkout our others project #email-marketing #email-blaster [#email-scraping]( https://scrapealot.com/?ref=7) 
+checkout our others project [#email-marketing](https://scrapealot.com/find-targeted-emails-leads-in-google/) #email-blaster [#email-scraping]( https://scrapealot.com/?ref=7) 
